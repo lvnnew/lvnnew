@@ -7,13 +7,12 @@
 </p>
 
 <p>
-  <i>DevOps engineer · Kubernetes · CI/CD · self-hosted forge of leshenko.space</i>
+  <i>DevOps engineer · Kubernetes · CI/CD · servant of the Machine God</i>
 </p>
 
 <p>
   <a href="https://t.me/leshenkov"><img src="https://img.shields.io/badge/Telegram-@leshenkov-0b0f0c?style=for-the-badge&logo=telegram&logoColor=39ff88" alt="Telegram" /></a>
-  <a href="https://lvnnew.github.io/Leshenko-ReactDeveloper-cv/"><img src="https://img.shields.io/badge/CV-Leshenko-0b0f0c?style=for-the-badge&logo=readthedocs&logoColor=c9a85c" alt="CV" /></a>
-  <a href="https://git.leshenko.space"><img src="https://img.shields.io/badge/Forge-git.leshenko.space-0b0f0c?style=for-the-badge&logo=gitea&logoColor=c9a85c" alt="Gitea" /></a>
+  <a href="https://vladimir.leshenko.space/"><img src="https://img.shields.io/badge/CV-Leshenko-0b0f0c?style=for-the-badge&logo=readthedocs&logoColor=c9a85c" alt="CV" /></a>
 </p>
 
 <img src="assets/litany.svg" width="880" alt="Litany of Deployment: kubectl rollout, helm upgrade, and the Machine Spirit is appeased" />
@@ -54,47 +53,9 @@
 
 <h3>🛡️ Wards &amp; Networks</h3>
 
-<p><img src="https://skillicons.dev/icons?i=cloudflare,obsidian&theme=dark" alt="Cloudflare, Obsidian" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" /></p>
+<p><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" /></p>
 
-<p><sub>Cloudflare tunnels · AmneziaWG / WireGuard / Xray VPN · OpenWrt · Teleport · Velero · CasaOS · Obsidian memory vault</sub></p>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🔥 The Forge
-
-<sub>A HOME LAB THAT NEVER SLEEPS</sub>
-
-</div>
-
-My forge is the mini-server **firebat**: Debian 13 with CasaOS, running 24/7. It serves my own domain **[leshenko.space](https://git.leshenko.space)**, hosts a self-hosted **Gitea** with Gitea Actions, and reaches the outside world through **Cloudflare tunnels**. On my own PC, an **RTX 3050** runs a local LLM (Qwen via Unsloth), and an Obsidian vault keeps a shared memory for all my AI agents.
-
-<div align="center">
-
-```mermaid
-flowchart LR
-    PC["🖥️ Workstation<br/>RTX 3050 · local Qwen"]
-    FB["⚙️ firebat<br/>Debian 13 · CasaOS · 24/7"]
-    GT["📜 Gitea + Gitea Actions"]
-    CS["🏠 CasaOS services"]
-    CF["🛡️ Cloudflare tunnels"]
-    DOM(["🌐 leshenko.space"])
-
-    PC -- "night shift" --> FB
-    FB --> GT
-    FB --> CS
-    FB --> CF
-    GT --> DOM
-    CF --> DOM
-
-    classDef brass fill:#0b0f0c,stroke:#c9a85c,stroke-width:1.5px,color:#e8d6a0;
-    classDef green fill:#07120b,stroke:#39ff88,stroke-width:1.5px,color:#9dffc4;
-    class PC,FB,GT,CS,CF brass;
-    class DOM green;
-```
+<p><sub>Cloudflare tunnels · AmneziaWG / WireGuard / Xray VPN · OpenWrt · Teleport · Velero</sub></p>
 
 </div>
 
@@ -110,9 +71,6 @@ flowchart LR
 
 | Relic | What it is |
 |---|---|
-| 🛠️ **[awg_ui](https://github.com/lvnnew/awg_ui)** | Web panel for AmneziaWG, WireGuard, Xray Reality, Telegram MTProxy, AdGuard and SOCKS5 |
-| 🎵 **Navidrome bot** | Telegram Mini App music player with Polish radio, self-hosted on the forge |
-| 🐝 **Hive World** | Browser survival game set in a Warhammer 40,000 hive city, self-hosted on the forge |
 | ⚽ **[sport-back](https://github.com/lvnnew/sport-back)** · **[sport-ui](https://github.com/lvnnew/sport-ui)** | Sportly backend and frontend: TypeScript, Docker, Helm, GitLab CI |
 | 📈 **[listing.investments](https://github.com/lvnnew/listing.investments)** | Next.js site with internationalisation |
 | 🧪 **[qa-portfolio](https://github.com/lvnnew/qa-portfolio)** | Postman collections and testing reports from my Test IT internship — the QA path that led to DevOps |

@@ -7,13 +7,12 @@
 </p>
 
 <p>
-  <i>DevOps-инженер · Kubernetes · CI/CD · своя кузница leshenko.space</i>
+  <i>DevOps-инженер · Kubernetes · CI/CD · служитель Бога-Машины</i>
 </p>
 
 <p>
   <a href="https://t.me/leshenkov"><img src="https://img.shields.io/badge/Telegram-@leshenkov-0b0f0c?style=for-the-badge&logo=telegram&logoColor=39ff88" alt="Telegram" /></a>
-  <a href="https://lvnnew.github.io/Leshenko-ReactDeveloper-cv/"><img src="https://img.shields.io/badge/CV-Leshenko-0b0f0c?style=for-the-badge&logo=readthedocs&logoColor=c9a85c" alt="Резюме" /></a>
-  <a href="https://git.leshenko.space"><img src="https://img.shields.io/badge/Кузница-git.leshenko.space-0b0f0c?style=for-the-badge&logo=gitea&logoColor=c9a85c" alt="Gitea" /></a>
+  <a href="https://vladimir.leshenko.space/"><img src="https://img.shields.io/badge/CV-Leshenko-0b0f0c?style=for-the-badge&logo=readthedocs&logoColor=c9a85c" alt="Резюме" /></a>
 </p>
 
 <img src="assets/litany.ru.svg" width="880" alt="Литания деплоя: kubectl rollout, helm upgrade, и Дух Машины умиротворён" />
@@ -54,47 +53,9 @@
 
 <h3>🛡️ Обереги и сети</h3>
 
-<p><img src="https://skillicons.dev/icons?i=cloudflare,obsidian&theme=dark" alt="Cloudflare, Obsidian" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" /></p>
+<p><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" /></p>
 
-<p><sub>Cloudflare-туннели · VPN AmneziaWG / WireGuard / Xray · OpenWrt · Teleport · Velero · CasaOS · хранилище памяти в Obsidian</sub></p>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🔥 Кузница
-
-<sub>ДОМАШНЯЯ ЛАБОРАТОРИЯ, КОТОРАЯ НЕ СПИТ</sub>
-
-</div>
-
-Моя кузница — мини-сервер **firebat**: Debian 13 с CasaOS, работает 24/7. Он обслуживает мой домен **[leshenko.space](https://git.leshenko.space)**, держит свой **Gitea** с Gitea Actions и выходит наружу через **туннели Cloudflare**. На моём ПК видеокарта **RTX 3050** крутит локальную нейросеть (Qwen через Unsloth), а в хранилище Obsidian лежит общая память для всех моих ИИ-агентов.
-
-<div align="center">
-
-```mermaid
-flowchart LR
-    PC["🖥️ Рабочая станция<br/>RTX 3050 · локальный Qwen"]
-    FB["⚙️ firebat<br/>Debian 13 · CasaOS · 24/7"]
-    GT["📜 Gitea + Gitea Actions"]
-    CS["🏠 Сервисы CasaOS"]
-    CF["🛡️ Туннели Cloudflare"]
-    DOM(["🌐 leshenko.space"])
-
-    PC -- "ночная смена" --> FB
-    FB --> GT
-    FB --> CS
-    FB --> CF
-    GT --> DOM
-    CF --> DOM
-
-    classDef brass fill:#0b0f0c,stroke:#c9a85c,stroke-width:1.5px,color:#e8d6a0;
-    classDef green fill:#07120b,stroke:#39ff88,stroke-width:1.5px,color:#9dffc4;
-    class PC,FB,GT,CS,CF brass;
-    class DOM green;
-```
+<p><sub>Cloudflare-туннели · VPN AmneziaWG / WireGuard / Xray · OpenWrt · Teleport · Velero</sub></p>
 
 </div>
 
@@ -110,9 +71,6 @@ flowchart LR
 
 | Реликвия | Что это |
 |---|---|
-| 🛠️ **[awg_ui](https://github.com/lvnnew/awg_ui)** | Веб-панель для AmneziaWG, WireGuard, Xray Reality, Telegram MTProxy, AdGuard и SOCKS5 |
-| 🎵 **Navidrome bot** | Музыкальный плеер в Telegram Mini App с польским радио, живёт в кузнице |
-| 🐝 **Hive World** | Браузерная survival-игра в городе-улье Warhammer 40,000, живёт в кузнице |
 | ⚽ **[sport-back](https://github.com/lvnnew/sport-back)** · **[sport-ui](https://github.com/lvnnew/sport-ui)** | Бэкенд и фронтенд Sportly: TypeScript, Docker, Helm, GitLab CI |
 | 📈 **[listing.investments](https://github.com/lvnnew/listing.investments)** | Сайт на Next.js с переводами |
 | 🧪 **[qa-portfolio](https://github.com/lvnnew/qa-portfolio)** | Postman-коллекции и отчёты о тестировании со стажировки в Test IT — путь из QA в DevOps |
@@ -126,7 +84,7 @@ flowchart LR
 <sub>++ ХРОНО-ЖУРНАЛ ++</sub>
 
 <p>
-  Лучше всего мне работается вечером и ночью, когда Терра спит, а в кузнице тихо.<br/>
+  Лучше всего мне работается вечером и ночью, когда Терра спит и вокруг тихо.<br/>
   Между деплоями: <b>видеоигры</b>, <b>музыка</b> и мрачная тьма <b>41-го тысячелетия</b>.
 </p>
 
