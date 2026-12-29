@@ -33,9 +33,16 @@
 
 <h3>☸️ Orchestration &amp; Delivery</h3>
 
-<p><img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,debian,gitlab,git,githubactions,bash&theme=dark&perline=8" alt="Kubernetes, Docker, Linux, Debian, GitLab CI, Git, GitHub Actions, Bash" /></p>
+<p><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48" alt="Kubernetes" title="Kubernetes — container orchestration" />
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker — containers" />
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" title="Linux — server OS" />
+<img src="https://skillicons.dev/icons?i=debian&theme=dark" width="48" alt="Debian" title="Debian — Linux distribution" />
+<img src="https://skillicons.dev/icons?i=gitlab&theme=dark" width="48" alt="GitLab CI" title="GitLab CI — CI/CD pipelines" />
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" title="Git — version control" />
+<img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions" title="GitHub Actions — CI/CD on GitHub" />
+<img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" alt="Bash" title="Bash — shell scripting" /></p>
 
-<p><img src="https://img.shields.io/badge/Helm-0b0f0c?style=for-the-badge&logo=helm&logoColor=c9a85c" alt="Helm" /> <img src="https://img.shields.io/badge/Gitea-0b0f0c?style=for-the-badge&logo=gitea&logoColor=c9a85c" alt="Gitea" /></p>
+<p><img src="https://img.shields.io/badge/Helm-0b0f0c?style=for-the-badge&logo=helm&logoColor=c9a85c" alt="Helm" title="Helm — Kubernetes package manager" /> <img src="https://img.shields.io/badge/Gitea-0b0f0c?style=for-the-badge&logo=gitea&logoColor=c9a85c" alt="Gitea" title="Gitea — self-hosted Git service" /></p>
 
 <p><sub>Kubernetes (RKE2) · Docker · Linux / Debian · GitLab CI (modular central CI) · Git · Gitea Actions · Bash</sub></p>
 
@@ -43,9 +50,17 @@
 
 <h3>🔮 Code &amp; Data</h3>
 
-<p><img src="https://skillicons.dev/icons?i=python,ts,nodejs,nextjs,react,postgres,rabbitmq,prometheus,grafana&theme=dark&perline=9" alt="Python, TypeScript, Node.js, Next.js, React, PostgreSQL, RabbitMQ, Prometheus, Grafana" /></p>
+<p><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" title="Python — automation and tooling" />
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript — typed JavaScript" />
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" title="Node.js — JavaScript runtime" />
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js" title="Next.js — React framework" />
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" title="React — UI library" />
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" title="PostgreSQL — relational database" />
+<img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="48" alt="RabbitMQ" title="RabbitMQ — message broker" />
+<img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" alt="Prometheus" title="Prometheus — metrics and alerting" />
+<img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" alt="Grafana" title="Grafana — dashboards" /></p>
 
-<p><img src="https://img.shields.io/badge/ClickHouse-0b0f0c?style=for-the-badge&logo=clickhouse&logoColor=c9a85c" alt="ClickHouse" /></p>
+<p><img src="https://img.shields.io/badge/ClickHouse-0b0f0c?style=for-the-badge&logo=clickhouse&logoColor=c9a85c" alt="ClickHouse" title="ClickHouse — analytical database" /></p>
 
 <p><sub>Python · TypeScript / Node.js · Next.js / React · PostgreSQL · RabbitMQ · Prometheus · Grafana</sub></p>
 
@@ -53,7 +68,7 @@
 
 <h3>🛡️ Wards &amp; Networks</h3>
 
-<p><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" /></p>
+<p><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" alt="Cloudflare" title="Cloudflare — CDN, DNS and tunnels" /> <img src="https://img.shields.io/badge/WireGuard-0b0f0c?style=for-the-badge&logo=wireguard&logoColor=c9a85c" alt="WireGuard" title="WireGuard — VPN" /> <img src="https://img.shields.io/badge/OpenWrt-0b0f0c?style=for-the-badge&logo=openwrt&logoColor=c9a85c" alt="OpenWrt" title="OpenWrt — router firmware" /></p>
 
 <p><sub>Cloudflare tunnels · AmneziaWG / WireGuard / Xray VPN · OpenWrt · Teleport · Velero</sub></p>
 
