@@ -38,10 +38,10 @@
 ---
 
 <p>
-  <i>From the weakness of flesh, Omnissiah save us.<br/>
-  From the error of the untested deploy, the Litany protect us.<br/>
-  There is no truth in hope, only in green pipelines.<br/>
-  <b>The Machine Spirit is appeased — deploy.</b></i>
+  <i>The flesh errs. The machine remembers.<br/>
+  What is untested is unsanctified.<br/>
+  Every failure a lesson, every release a rite.<br/>
+  <b>The Omnissiah guides my hand.</b></i>
 </p>
 
 </div>
