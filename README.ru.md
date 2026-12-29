@@ -78,22 +78,6 @@
 
 <div align="center">
 
-## 📿 Реликвии
-
-<sub>ТРУДЫ, ХРАНИМЫЕ В РЕЛИКВАРИИ</sub>
-
-</div>
-
-| Реликвия | Что это |
-|---|---|
-| ⚽ **[sport-back](https://github.com/lvnnew/sport-back)** · **[sport-ui](https://github.com/lvnnew/sport-ui)** | Бэкенд и фронтенд Sportly: TypeScript, Docker, Helm, GitLab CI |
-| 📈 **[listing.investments](https://github.com/lvnnew/listing.investments)** | Сайт на Next.js с переводами |
-| 🧪 **[qa-portfolio](https://github.com/lvnnew/qa-portfolio)** | Postman-коллекции и отчёты о тестировании со стажировки в Test IT — путь из QA в DevOps |
-
-<br/>
-
-<div align="center">
-
 ## 🌙 Ночная смена
 
 <sub>++ ХРОНО-ЖУРНАЛ ++</sub>
@@ -117,8 +101,6 @@
   Нет истины в надежде, лишь в зелёных пайплайнах.<br/>
   <b>Дух Машины умиротворён — деплой.</b></i>
 </p>
-
-<sub>✠ &nbsp; когда-то Rune Priest, ныне служитель Омниссии &nbsp; ✠</sub>
 
 <br/><br/>
 

@@ -78,22 +78,6 @@
 
 <div align="center">
 
-## 📿 Relics
-
-<sub>WORKS KEPT IN THE RELIQUARY</sub>
-
-</div>
-
-| Relic | What it is |
-|---|---|
-| ⚽ **[sport-back](https://github.com/lvnnew/sport-back)** · **[sport-ui](https://github.com/lvnnew/sport-ui)** | Sportly backend and frontend: TypeScript, Docker, Helm, GitLab CI |
-| 📈 **[listing.investments](https://github.com/lvnnew/listing.investments)** | Next.js site with internationalisation |
-| 🧪 **[qa-portfolio](https://github.com/lvnnew/qa-portfolio)** | Postman collections and testing reports from my Test IT internship — the QA path that led to DevOps |
-
-<br/>
-
-<div align="center">
-
 ## 🌙 Night Shift
 
 <sub>++ CHRONO-LOG ++</sub>
@@ -117,8 +101,6 @@
   There is no truth in hope, only in green pipelines.<br/>
   <b>The Machine Spirit is appeased — deploy.</b></i>
 </p>
-
-<sub>✠ &nbsp; once a Rune Priest, now a servant of the Omnissiah &nbsp; ✠</sub>
 
 <br/><br/>
 
