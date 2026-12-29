@@ -27,7 +27,7 @@
 
 <sub>THE INSTRUMENTS BY WHICH THE MACHINE SPIRIT IS SERVED</sub>
 
-<img src="assets/skills_tree.svg" width="880" alt="Skills tree: DEVOPS — Orchestration &amp; Delivery (Kubernetes, Helm, Docker, GitLab CI, GitHub Actions, Gitea, Git); Systems &amp; Networks (Linux, Debian, Bash, Cloudflare, WireGuard / AmneziaWG, OpenWrt, Teleport, Velero); Code (Python, TypeScript, Node.js, Next.js, React); Data &amp; Observability (PostgreSQL, ClickHouse, RabbitMQ, Prometheus, Grafana)" />
+<img src="assets/skills_tree.svg" width="880" alt="Skills tree: DEVOPS — Orchestration &amp; Delivery (Kubernetes, Helm, Docker, GitLab CI, GitHub Actions, Git); Systems &amp; Networks (Linux, Debian, Bash, Teleport, Velero); Code (Python, TypeScript, Node.js, Next.js, React); Data &amp; Observability (PostgreSQL, ClickHouse, RabbitMQ, Prometheus, Grafana)" />
 
 </div>
 

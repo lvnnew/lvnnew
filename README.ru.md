@@ -27,7 +27,7 @@
 
 <sub>ОРУДИЯ, КОТОРЫМИ СЛУЖАТ ДУХУ МАШИНЫ</sub>
 
-<img src="assets/skills_tree.ru.svg" width="880" alt="Схема священных инструментов: DEVOPS — Оркестрация и доставка (Kubernetes, Helm, Docker, GitLab CI, GitHub Actions, Gitea, Git); Системы и сети (Linux, Debian, Bash, Cloudflare, WireGuard / AmneziaWG, OpenWrt, Teleport, Velero); Код (Python, TypeScript, Node.js, Next.js, React); Данные и наблюдаемость (PostgreSQL, ClickHouse, RabbitMQ, Prometheus, Grafana)" />
+<img src="assets/skills_tree.ru.svg" width="880" alt="Схема священных инструментов: DEVOPS — Оркестрация и доставка (Kubernetes, Helm, Docker, GitLab CI, GitHub Actions, Git); Системы и сети (Linux, Debian, Bash, Teleport, Velero); Код (Python, TypeScript, Node.js, Next.js, React); Данные и наблюдаемость (PostgreSQL, ClickHouse, RabbitMQ, Prometheus, Grafana)" />
 
 </div>
 
